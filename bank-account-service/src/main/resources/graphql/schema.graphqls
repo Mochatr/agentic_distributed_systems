@@ -1,0 +1,32 @@
+# Reads
+type Query {
+    comptes: [Compte]
+    compteById(id: ID!): Compte
+}
+
+# Writes
+type Mutation {
+    addCompte(compte: CompteInput!): Compte
+    updateCompte(id: ID!, compte: CompteInput!): Compte
+    deleteCompte(id: ID!): Boolean
+}
+
+type Compte {
+    id: ID
+    createdAt: String
+    balance: Float
+    currency: String
+    type: AccountType
+}
+
+# What a client sends (mirrors CompteRequestDTO)
+input CompteInput {
+    balance: Float
+    currency: String
+    type: AccountType
+}
+
+enum AccountType {
+    CURRENT_ACCOUNT
+    SAVING_ACCOUNT
+}
