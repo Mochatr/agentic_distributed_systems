@@ -1,6 +1,9 @@
 spring:
   application:
     name: gateway-service
+  # Extra configuration from config-service (optional: the gateway still starts without it)
+  config:
+    import: optional:configserver:http://localhost:9999
   cloud:
     gateway:
       server:
