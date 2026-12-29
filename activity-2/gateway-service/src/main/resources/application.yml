@@ -28,6 +28,10 @@ spring:
               uri: lb://BILLING-SERVICE
               predicates:
                 - Path=/api/bills/**
+            - id: ai-agent
+              uri: lb://AI-AGENT
+              predicates:
+                - Path=/api/agent/**
 
 server:
   port: 8888

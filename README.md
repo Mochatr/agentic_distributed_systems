@@ -10,7 +10,7 @@ through MCP.
 | Part | Topic | Status | Folder |
 |---|---|---|---|
 | **Activity 1** | Implementing a microservice | ✅ Done | [`activity-1/`](activity-1/) |
-| **Activity 2** | Microservice architecture (Spring Cloud) + conversational AI agent | ⏳ Not started | — |
+| **Activity 2** | Microservice architecture (Spring Cloud) + conversational AI agent | ✅ Done | [`activity-2/`](activity-2/) |
 | **Activity 3** | Event-Driven Architecture: CQRS & Event Sourcing with Axon | ⏳ Not started | — |
 | **Activity 4** | Event streaming with Kafka | ⏳ Not started | — |
 | **Project** | Agentic distributed systems | ⏳ Not started | — |
@@ -58,11 +58,11 @@ create, activate, credit, debit, change status, statement history, and real-time
 | Area | Technologies |
 |---|---|
 | Language & build | Java 21, Maven |
-| Framework | Spring Boot 3.5, Spring Data JPA, Spring Data REST, Spring for GraphQL |
+| Framework | Spring Boot 3.5, Spring Data JPA, Spring Data REST, Spring for GraphQL, Spring Cloud 2025.0 |
 | Microservices | Spring Cloud Gateway, Eureka, Config, OpenFeign, Resilience4j |
 | Events & messaging | Axon Framework / Axon Server, Apache Kafka, Spring Cloud Stream, Kafka Streams |
 | Data | H2, PostgreSQL |
-| AI | Spring AI, MCP (Model Context Protocol) |
+| AI | Spring AI 1.1, MCP (Model Context Protocol) |
 | Front-end & clients | Angular, Discord, Telegram |
 | Tooling | Docker / Docker Compose, Swagger UI (springdoc), Postman / REST Client |
 
@@ -72,6 +72,7 @@ create, activate, credit, debit, change status, statement history, and real-time
 .
 ├── .devcontainer/     # GitHub Codespaces environment (Java 21, Maven, Docker)
 ├── activity-1/        # Activity 1: bank-account microservice
+├── activity-2/        # Activity 2: billing microservices, gateway, Eureka, config, AI agent (MCP), Angular
 ├── notes/             # Concept notes with diagrams
 └── README.md
 ```
@@ -79,7 +80,7 @@ create, activate, credit, debit, change status, statement history, and real-time
 ## Development environment
 
 The repository is set up for **GitHub Codespaces**: opening it in a Codespace builds a container with
-Java 21, Maven and Docker, plus the VS Code extensions for Java, Spring Boot, REST Client, GraphQL and
+Java 21, Maven, Docker and Node.js, plus the VS Code extensions for Java, Spring Boot, REST Client, GraphQL and
 Mermaid diagrams. Nothing needs to be installed locally.
 
 To check the environment:
@@ -90,5 +91,5 @@ java -version && mvn -v && docker run --rm hello-world
 
 ## Secrets
 
-API keys (for example for the LLM provider used by Spring AI) are **never committed**. They are
-provided through environment variables or Codespaces secrets.
+API keys and bot tokens (`OPENAI_API_KEY`, `TELEGRAM_BOT_TOKEN`, `DISCORD_BOT_TOKEN`) are **never
+committed**. They are provided through environment variables or Codespaces secrets.

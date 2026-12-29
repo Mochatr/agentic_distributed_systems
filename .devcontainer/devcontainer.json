@@ -8,7 +8,8 @@
       "installGradle": "false"
     },
     "ghcr.io/devcontainers/features/docker-in-docker:2": { "moby": false },
-    "ghcr.io/devcontainers/features/github-cli:1": {}
+    "ghcr.io/devcontainers/features/github-cli:1": {},
+    "ghcr.io/devcontainers/features/node:1": { "version": "lts" }
   },
   "hostRequirements": {
     "cpus": 2,
@@ -18,13 +19,16 @@
   "containerEnv": {
     "MAVEN_OPTS": "-Xmx1g"
   },
-  "forwardPorts": [8080, 8081, 8082, 8888, 8761],
+  "forwardPorts": [4200, 8081, 8082, 8083, 8087, 8888, 8761, 9999],
   "portsAttributes": {
-    "8080": { "label": "Service / Gateway" },
-    "8081": { "label": "Service 2" },
-    "8082": { "label": "Service 3" },
-    "8888": { "label": "Config Service" },
-    "8761": { "label": "Discovery (Eureka)" }
+    "4200": { "label": "Angular client" },
+    "8081": { "label": "Service 1" },
+    "8082": { "label": "Service 2" },
+    "8083": { "label": "Service 3" },
+    "8087": { "label": "AI agent" },
+    "8888": { "label": "Gateway" },
+    "8761": { "label": "Discovery (Eureka)" },
+    "9999": { "label": "Config Service" }
   },
   "customizations": {
     "vscode": {
@@ -45,6 +49,6 @@
       }
     }
   },
-  "postCreateCommand": "java -version && mvn -v && docker --version",
+  "postCreateCommand": "java -version && mvn -v && docker --version && node -v",
   "remoteUser": "vscode"
 }
