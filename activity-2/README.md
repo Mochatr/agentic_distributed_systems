@@ -9,7 +9,7 @@ services through MCP.
 | # | Task | Status |
 |---|---|---|
 | 1 | `customer-service`: manage customers | ✅ |
-| 2 | `inventory-service`: manage products | ⏳ |
+| 2 | `inventory-service`: manage products | ✅ |
 | 3 | Spring Cloud Gateway | ⏳ |
 | 4 | Static routing configuration | ⏳ |
 | 5 | Eureka discovery service | ⏳ |
@@ -25,6 +25,7 @@ services through MCP.
 | Service | Port | Purpose |
 |---|---|---|
 | `customer-service` | 8081 | Customers (Spring Data REST at `/api/customers`) |
+| `inventory-service` | 8082 | Products (Spring Data REST at `/api/products`) |
 
 ## Run
 
