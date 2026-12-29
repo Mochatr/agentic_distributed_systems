@@ -5,14 +5,20 @@ spring:
     gateway:
       server:
         webflux:
-          # Static routing: each route maps a path to a fixed service address
+          # Dynamic routing: one route per service registered in Eureka,
+          # e.g. /customer-service/api/customers -> an instance of CUSTOMER-SERVICE
+          discovery:
+            locator:
+              enabled: true
+              lower-case-service-id: true
+          # Friendly paths, resolved through Eureka with load balancing (lb://SERVICE-NAME)
           routes:
             - id: customer-service
-              uri: http://localhost:8081
+              uri: lb://CUSTOMER-SERVICE
               predicates:
                 - Path=/api/customers/**
             - id: inventory-service
-              uri: http://localhost:8082
+              uri: lb://INVENTORY-SERVICE
               predicates:
                 - Path=/api/products/**
 

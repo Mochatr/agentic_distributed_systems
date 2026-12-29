@@ -13,7 +13,7 @@ services through MCP.
 | 3 | Spring Cloud Gateway | ✅ |
 | 4 | Static routing configuration | ✅ |
 | 5 | Eureka discovery service | ✅ |
-| 6 | Dynamic gateway routes | ⏳ |
+| 6 | Dynamic gateway routes | ✅ |
 | 7 | `billing-service` with OpenFeign | ⏳ |
 | 8 | Configuration service | ⏳ |
 | 9 | Conversational AI agent connected to the microservices via MCP | ⏳ |
