@@ -15,7 +15,7 @@ services through MCP.
 | 5 | Eureka discovery service | ✅ |
 | 6 | Dynamic gateway routes | ✅ |
 | 7 | `billing-service` with OpenFeign | ✅ |
-| 8 | Configuration service | ⏳ |
+| 8 | Configuration service | ✅ |
 | 9 | Conversational AI agent connected to the microservices via MCP | ⏳ |
 | 10 | Discord and Telegram clients for the agent | ⏳ |
 | 11 | Angular client | ⏳ |
@@ -24,6 +24,7 @@ services through MCP.
 
 | Service | Port | Purpose |
 |---|---|---|
+| `config-service` | 9999 | Spring Cloud Config, serving `config-repo/` |
 | `discovery-service` | 8761 | Eureka registry (dashboard at `/`) |
 | `customer-service` | 8081 | Customers (Spring Data REST at `/api/customers`) |
 | `inventory-service` | 8082 | Products (Spring Data REST at `/api/products`) |
