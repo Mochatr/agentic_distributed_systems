@@ -17,7 +17,7 @@ services through MCP.
 | 7 | `billing-service` with OpenFeign | ✅ |
 | 8 | Configuration service | ✅ |
 | 9 | Conversational AI agent connected to the microservices via MCP | ✅ |
-| 10 | Discord and Telegram clients for the agent | ⏳ |
+| 10 | Discord and Telegram clients for the agent | ✅ |
 | 11 | Angular client | ⏳ |
 
 ## Services
