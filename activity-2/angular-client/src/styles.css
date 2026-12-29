@@ -1,0 +1,13 @@
+body { margin: 0; font-family: system-ui, sans-serif; color: #111827; }
+table { border-collapse: collapse; width: 100%; margin-top: 1rem; }
+th, td { text-align: left; padding: 0.5rem 0.75rem; border-bottom: 1px solid #e5e7eb; }
+th { background: #f3f4f6; }
+tr.low td { color: #b91c1c; }
+a { color: #2563eb; }
+.error { color: #b91c1c; }
+.hint { color: #6b7280; }
+.messages { display: flex; flex-direction: column; gap: 0.5rem; margin: 1rem 0; }
+.message { padding: 0.5rem 0.75rem; border-radius: 0.5rem; background: #f3f4f6; max-width: 80%; white-space: pre-wrap; }
+.message.user { align-self: flex-end; background: #dbeafe; }
+form { display: flex; gap: 0.5rem; }
+form input { flex: 1; padding: 0.5rem; }
