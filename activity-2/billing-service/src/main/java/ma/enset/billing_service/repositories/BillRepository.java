@@ -12,4 +12,7 @@ public interface BillRepository extends JpaRepository<Bill, Long> {
     @Override
     @EntityGraph(attributePaths = "productItems")
     List<Bill> findAll();
+
+    @EntityGraph(attributePaths = "productItems")
+    List<Bill> findByCustomerId(Long customerId);
 }
