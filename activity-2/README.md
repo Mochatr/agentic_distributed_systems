@@ -11,7 +11,7 @@ services through MCP.
 | 1 | `customer-service`: manage customers | ✅ |
 | 2 | `inventory-service`: manage products | ✅ |
 | 3 | Spring Cloud Gateway | ✅ |
-| 4 | Static routing configuration | ⏳ |
+| 4 | Static routing configuration | ✅ |
 | 5 | Eureka discovery service | ⏳ |
 | 6 | Dynamic gateway routes | ⏳ |
 | 7 | `billing-service` with OpenFeign | ⏳ |
