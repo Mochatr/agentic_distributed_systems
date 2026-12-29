@@ -12,7 +12,7 @@ services through MCP.
 | 2 | `inventory-service`: manage products | ✅ |
 | 3 | Spring Cloud Gateway | ✅ |
 | 4 | Static routing configuration | ✅ |
-| 5 | Eureka discovery service | ⏳ |
+| 5 | Eureka discovery service | ✅ |
 | 6 | Dynamic gateway routes | ⏳ |
 | 7 | `billing-service` with OpenFeign | ⏳ |
 | 8 | Configuration service | ⏳ |
@@ -24,6 +24,7 @@ services through MCP.
 
 | Service | Port | Purpose |
 |---|---|---|
+| `discovery-service` | 8761 | Eureka registry (dashboard at `/`) |
 | `customer-service` | 8081 | Customers (Spring Data REST at `/api/customers`) |
 | `inventory-service` | 8082 | Products (Spring Data REST at `/api/products`) |
 | `gateway-service` | 8888 | Single entry point (Spring Cloud Gateway, reactive) |
