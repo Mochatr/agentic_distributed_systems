@@ -31,4 +31,8 @@ public class ProductItem {
     // Filled at read time through OpenFeign, never persisted
     @Transient
     private Product product;
+
+    public double getTotal() {
+        return quantity * unitPrice;
+    }
 }
